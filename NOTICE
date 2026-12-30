@@ -1,0 +1,7 @@
+# Scope and upstream rights
+
+The maintainer's independently authored, copyrightable configuration additions and documentation are licensed under [MITNC-1.0](LICENSE) only to the extent that blackkcold holds the rights and authority to grant them. The exclusion and reservation of rights in Section 2 apply to that covered material, including against Anthropic and Claude-related excluded parties.
+
+The rule lists and YAML files explicitly identify ACL4SSR and 神机规则 (Shenji rules) as upstream/integrated sources. `hryDIYstrategy.ini` also references external ACL4SSR rule sets. Existing source acknowledgments and references are retained; these upstream rules, referenced works, and any third-party or unverified portions are **not** relicensed or claimed by blackkcold. They remain governed by the respective rights holders' terms. No new permission is granted for those portions. This notice does not determine or modify the licensing of upstream projects.
+
+Previously valid grants remain subject to their original terms. This is a forward-looking license and rights reservation for covered original contributions, not a technical access block or a retroactive cancellation of earlier rights.
